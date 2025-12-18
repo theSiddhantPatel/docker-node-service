@@ -1,0 +1,3 @@
+node_modules
+#Why:node_modules → (to hide) rebuilt inside Docker
+.env
