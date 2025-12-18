@@ -38,7 +38,7 @@ function basicAuth(req, res, next) {
 
 // Public route
 app.get("/", (req, res) => {
-  res.send("Hello, world!");
+  res.send("Hello from CI/CD!");
 });
 
 // Protected route
